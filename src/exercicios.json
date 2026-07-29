@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nome": "Supino Reto com Barra",
+    "musculo": "Peito",
+    "equipamento": "Barra",
+    "instrucoes": "Deite-se no banco, empurre a barra para cima com força e desça de forma controlada até ao peito."
+  },
+  {
+    "id": 2,
+    "nome": "Flexões de Braço",
+    "musculo": "Peito",
+    "equipamento": "Peso do Corpo",
+    "instrucoes": "Mantenha o corpo reto, apoie as mãos no chão e dobre os cotovelos até quase tocar no chão."
+  },
+  {
+    "id": 3,
+    "nome": "Puxada na Polia Alta",
+    "musculo": "Costas",
+    "equipamento": "Cabo",
+    "instrucoes": "Sente-se de frente para a máquina, puxe a barra na direção do peito e controle o regresso."
+  },
+  {
+    "id": 4,
+    "nome": "Remada Curvada",
+    "musculo": "Costas",
+    "equipamento": "Halteres",
+    "instrucoes": "Incline a cintura para a frente, mantenha a coluna reta e puxe os halteres até à cintura."
+  },
+  {
+    "id": 5,
+    "nome": "Agachamento Livre",
+    "musculo": "Pernas",
+    "equipamento": "Barra",
+    "instrucoes": "Coloque a barra nos ombros, dobre os joelhos até 90 graus e suba mantendo o tronco firme."
+  },
+  {
+    "id": 6,
+    "nome": "Leg Press",
+    "musculo": "Pernas",
+    "equipamento": "Máquina",
+    "instrucoes": "Apoie os pés na plataforma, empurre mantendo a coluna apoiada e desça até 90 graus."
+  },
+  {
+    "id": 7,
+    "nome": "Curl de Bíceps com Halteres",
+    "musculo": "Braços",
+    "equipamento": "Halteres",
+    "instrucoes": "Mantenha os cotovelos junto ao corpo e dobre os braços elevando os halteres."
+  },
+  {
+    "id": 8,
+    "nome": "Tríceps na Polia",
+    "musculo": "Braços",
+    "equipamento": "Cabo",
+    "instrucoes": "Empurre a corda/barra para baixo até esticar totalmente os braços, mantendo cotovelos fixos."
+  }
+]
